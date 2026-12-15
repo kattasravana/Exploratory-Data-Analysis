@@ -29,7 +29,6 @@ SQL Server | SSMS | GitHub
 - Top 5 products
 ![Revenue by Top 5 products](Docs/ranking_by_revenue.png)
 
-- insight 3, e.g. date range covered by the data
 
 ## How to Run
 1. Clone the repo
