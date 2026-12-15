@@ -27,7 +27,8 @@ SQL Server | SSMS | GitHub
   
 ![Key metrics report](Docs/key_metrics_report.png.png)
 
-- insight 2, e.g. top-performing product category
+- Top 5 products
+[](Docs/ranking_by_revenue.png)
 - insight 3, e.g. date range covered by the data
 
 ## How to Run
