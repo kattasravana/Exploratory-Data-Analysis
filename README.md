@@ -24,7 +24,7 @@ SQL Server | SSMS | GitHub
 
 ## Key Insights
 - Business Key Metrics
-![Key metrics report](docs/key_metrics_report.png)
+![Key metrics report](Docs/key_metrics_report.png.png)
 
 - insight 2, e.g. top-performing product category
 - insight 3, e.g. date range covered by the data
