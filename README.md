@@ -23,9 +23,9 @@ SQL Server | SSMS | GitHub
 | Ranking analysis | `06_ranking_analysis.sql` | `ORDER BY`, `TOP`, `RANK` |
 
 ## Key Insights
-- <insight 1, e.g. total sales and customer count>
-- <insight 2, e.g. top-performing product category>
-- <insight 3, e.g. date range covered by the data>
+- insight 1, e.g. total sales and customer count
+- insight 2, e.g. top-performing product category
+- insight 3, e.g. date range covered by the data
 
 ## How to Run
 1. Clone the repo
