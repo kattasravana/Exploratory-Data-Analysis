@@ -29,6 +29,8 @@ SQL Server | SSMS | GitHub
 - Top 5 products
 ![Revenue by Top 5 products](Docs/ranking_by_revenue.png)
 
+- Revenue by Category
+![Revenue by Category](Docs/Revenue_by_category.png)
 
 ## How to Run
 1. Clone the repo
