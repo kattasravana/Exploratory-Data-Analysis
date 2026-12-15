@@ -23,12 +23,12 @@ SQL Server | SSMS | GitHub
 | Ranking analysis | `06_ranking_analysis.sql` | `ORDER BY`, `TOP`, `RANK` |
 
 ## Key Insights
-- Business Key Metrics
-  
+- Business Key Metrics  
 ![Key metrics report](Docs/key_metrics_report.png.png)
 
 - Top 5 products
-[](Docs/ranking_by_revenue.png)
+![Revenue by Top 5 products](Docs/ranking_by_revenue.png)
+
 - insight 3, e.g. date range covered by the data
 
 ## How to Run
