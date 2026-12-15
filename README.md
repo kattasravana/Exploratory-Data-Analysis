@@ -23,7 +23,9 @@ SQL Server | SSMS | GitHub
 | Ranking analysis | `06_ranking_analysis.sql` | `ORDER BY`, `TOP`, `RANK` |
 
 ## Key Insights
-- insight 1, e.g. total sales and customer count
+- insight 1 ### Business Key Metrics
+![Key metrics report](docs/key_metrics_report.png)
+
 - insight 2, e.g. top-performing product category
 - insight 3, e.g. date range covered by the data
 
